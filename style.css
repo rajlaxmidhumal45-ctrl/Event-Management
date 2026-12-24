@@ -1,0 +1,2766 @@
+/* =====================================================
+   GENERAL
+===================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #07134b;
+}
+
+/* =====================================================
+   NAVBAR
+===================================================== */
+
+.evento-navbar {
+  height: 120px;
+  background-color: #ffffff;
+  position: relative;
+  z-index: 10;
+}
+
+.evento-navbar .container-fluid {
+  height: 100%;
+}
+.evento-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #ffffff;
+}
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.evento-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #07134b !important;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+/* Logo A */
+
+.logo-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #34209b;
+
+  font-size: 43px;
+  font-weight: 800;
+
+  line-height: 1;
+}
+
+/* =====================================================
+   NAVIGATION LINKS
+===================================================== */
+
+.evento-navbar .nav-link {
+  color: #07134b;
+
+  font-size: 15px;
+  font-weight: 500;
+  margin-left: 30px;
+
+  padding: 10px 8px !important;
+
+  transition: none;
+}
+
+.evento-navbar .nav-link:hover {
+  color: #34209b;
+}
+
+/* =====================================================
+   GET YOUR TICKET BUTTON
+===================================================== */
+
+.ticket-btn {
+  position: relative;
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 180px;
+  height: 65px;
+
+  background-color: #391b9b;
+  color: #ffffff;
+
+  text-decoration: none;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Sliding blue background */
+
+.ticket-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 100%;
+
+  background-color: #4747f5;
+
+  transition: width 0.2s ease;
+
+  z-index: -1;
+}
+
+/* Hover */
+
+.ticket-btn:hover::before {
+  width: 100%;
+}
+
+/* Keep text visible */
+
+.ticket-btn:hover {
+  color: #ffffff;
+}
+
+/* =====================================================
+   HERO SECTION
+===================================================== */
+
+.hero-section {
+  position: relative;
+
+  min-height: 735px;
+
+  background-image: url("images/1.jpg");
+  background-size: cover;
+  background-position: center;
+
+  overflow: hidden;
+}
+
+/* =====================================================
+   PURPLE OVERLAY
+===================================================== */
+
+.hero-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    90deg,
+    rgba(71, 38, 170, 0.94) 0%,
+    rgba(69, 36, 166, 0.88) 45%,
+    rgba(43, 23, 103, 0.7) 60%,
+    rgba(24, 14, 65, 0.6) 100%
+  );
+}
+
+/* =====================================================
+   HERO CONTAINER
+===================================================== */
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  margin-right: -10px;
+  margin-top: 20px;
+
+  min-height: 735px;
+
+  display: flex;
+  align-items: center;
+}
+
+/* =====================================================
+   SMALL TITLE
+===================================================== */
+
+.hero-small-title {
+  display: flex;
+  align-items: center;
+
+  gap: 34px;
+
+  margin-bottom: 55px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.small-line {
+  display: inline-block;
+
+  width: 84px;
+  height: 2px;
+
+  background-color: #ffffff;
+}
+
+/* =====================================================
+   MAIN HEADING
+===================================================== */
+
+.hero-title {
+  color: #ffffff;
+
+  font-size: 80px;
+  line-height: 1.18;
+
+  font-weight: 700;
+
+  margin-bottom: 55px;
+
+  letter-spacing: -2px;
+}
+
+/* =====================================================
+   HERO BUTTONS
+===================================================== */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+
+  gap: 32px;
+}
+
+/* Download Button */
+
+.download-btn {
+  position: relative;
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 180px;
+  height: 65px;
+
+  background-color: #ffffff;
+  color: #4747f5;
+  text-decoration: none;
+
+  font-size: 17px;
+
+  overflow: hidden;
+  z-index: 1;
+}
+
+.download-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 100%;
+
+  background-color: #d4f33b;
+
+  transition: width 0.2s ease;
+
+  z-index: -1;
+}
+
+/* =====================================================
+   DOWNLOAD BUTTON
+===================================================== */
+
+.download-btn {
+  position: relative;
+
+  width: 185px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #ffffff;
+  color: #39209b;
+
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 500;
+
+  overflow: hidden;
+  z-index: 1;
+}
+
+/* Purple sliding background */
+
+.download-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 100%;
+
+  background-color: #e2dc29cb;
+
+  transition: width 0.4s ease;
+
+  z-index: -1;
+}
+
+/* Hover transition */
+
+.download-btn:hover::before {
+  width: 100%;
+}
+
+/* Text changes to white */
+
+.download-btn:hover {
+  color: #ffffff;
+}
+
+/* =====================================================
+   PLAY BUTTON
+===================================================== */
+
+.play-btn {
+  width: 70px;
+  height: 70px;
+
+  border: 1px solid #f2d335;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #f2d335;
+
+  text-decoration: none;
+
+  font-size: 29px;
+}
+
+.play-btn:hover {
+  color: #f2d335;
+}
+.countdown-box {
+  position: absolute;
+  color: #ebd35b;
+  right: 5%;
+  bottom: 50px;
+
+  display: flex;
+  align-items: center;
+  gap: 0;
+
+  padding: 20px 25px;
+}
+
+.countdown-item {
+  position: relative;
+  text-align: center;
+  min-width: 80px;
+  padding: 0 15px;
+}
+
+/* Add : between countdown items */
+.countdown-item:not(:last-child)::after {
+  content: ":";
+  position: absolute;
+  right: -5px;
+  top: 8px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.countdown-item span {
+  display: block;
+  font-size: 52px;
+  font-weight: 700;
+}
+
+.countdown-item small {
+  display: block;
+  margin-top: 3px;
+  font-size: 15px;
+  text-transform: uppercase;
+}
+
+/* ==========================================
+   CONFERENCE SECTION
+========================================== */
+
+.conference-section {
+  width: 100%;
+
+  padding-top: 98px;
+  padding-bottom: 100px;
+
+  overflow: hidden;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.conference-section .container {
+  max-width: 1350px;
+}
+
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
+.conference-content {
+  position: relative;
+
+  z-index: 3;
+
+  padding-top: 5px;
+}
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.conference-title {
+  margin: 0 70px 42px;
+
+  color: #29294e;
+
+  font-size: 50px;
+  font-weight: 700;
+
+  line-height: 1.28;
+
+  letter-spacing: -1.8px;
+}
+
+/* ==========================================
+   DESCRIPTION
+========================================== */
+
+.conference-text {
+  max-width: 650px;
+
+  margin: 0px 70px 55px;
+
+  color: #596078;
+
+  font-size: 17px;
+  font-weight: 400;
+
+  line-height: 1.75;
+}
+
+/* Second paragraph */
+
+.conference-text:nth-of-type(2) {
+  margin-bottom: 62px;
+}
+
+/* ==========================================
+   EVENT INFORMATION
+========================================== */
+
+.event-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 145px;
+}
+
+/* Individual Event */
+
+.event-box {
+  display: flex;
+  margin-left: 48px;
+
+  align-items: center;
+
+  gap: 25px;
+}
+
+/* ==========================================
+   EVENT ICON
+========================================== */
+
+.event-icon {
+  width: 42px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  color: #092f63;
+
+  font-size: 32px;
+}
+
+/* ==========================================
+   EVENT TITLE
+========================================== */
+
+.event-title {
+  margin-left: 10px;
+  color: #092f63;
+
+  font-size: 22px;
+  font-weight: 500;
+
+  line-height: 1.3;
+}
+
+/* ==========================================
+   EVENT LOCATION / DATE
+========================================== */
+
+.event-location {
+  margin: 0;
+
+  color: #7a8195;
+
+  font-size: 15px;
+
+  line-height: 1.5;
+
+  white-space: nowrap;
+}
+
+/* ==========================================
+   PURPLE LINE
+========================================== */
+
+.purple-line {
+  margin-top: 91px;
+  margin-left: 8%;
+}
+
+/* ==========================================
+   IMAGE WRAPPER
+========================================== */
+
+.image-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 670px;
+}
+
+/* ==========================================
+   MAIN IMAGE
+========================================== */
+
+.main-image {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+
+  width: 590px;
+  height: 670px;
+
+  display: block;
+
+  object-fit: cover;
+
+  z-index: 1;
+}
+
+/* ==========================================
+   SMALL OVERLAPPING IMAGE
+========================================== */
+
+.small-image {
+  position: absolute;
+
+  left: -122px;
+  bottom: -4px;
+
+  width: 340px;
+  height: 215px;
+
+  display: block;
+
+  object-fit: cover;
+
+  border: 20px solid rgba(255, 255, 255, 0.25);
+
+  z-index: 5;
+}
+/* ==================================================
+   SPEAKERS SECTION
+================================================== */
+
+.speakers-section {
+  position: relative;
+
+  width: 100%;
+
+  padding: 75px 0 100px;
+
+  overflow: hidden;
+
+  background: linear-gradient(180deg, #39148f 0%, #35118f 50%, #4215a5 100%);
+
+  color: #ffffff;
+}
+
+/* ==================================================
+   CONTAINER
+================================================== */
+
+.speakers-section .container {
+  max-width: 1350px;
+}
+
+/* ==================================================
+   LEFT CONTENT
+================================================== */
+
+.speakers-content {
+  padding-top: 10px;
+}
+
+/* ==================================================
+   TITLE
+================================================== */
+
+.speakers-title {
+  margin: 0 0 42px;
+
+  color: #ffffff;
+
+  font-size: 60px;
+  font-weight: 600;
+
+  line-height: 1.3;
+
+  letter-spacing: -1.5px;
+}
+
+/* ==================================================
+   DESCRIPTION
+================================================== */
+
+.speakers-description {
+  max-width: 650px;
+
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  line-height: 1.8;
+}
+
+/* ==================================================
+   VIEW SPEAKERT BUTTON
+================================================== */
+
+.speaker-btn {
+  position: relative;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 211px;
+  height: 70px;
+
+  margin-top: 60px;
+  margin-left: 30px;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  color: #35118d;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  text-decoration: none;
+
+  z-index: 1;
+
+  transition: color 0.4s ease;
+}
+
+/* Button purple animation */
+
+.speaker-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: #0c0c0c;
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: transform 0.4s ease;
+
+  z-index: -1;
+}
+
+/* Button hover */
+
+.speaker-btn:hover {
+  color: #092f63;
+}
+
+.speaker-btn:hover::before {
+  transform: scaleX(1);
+}
+
+/* ==================================================
+   SPEAKER CARD
+================================================== */
+
+.speaker-card {
+  width: 100%;
+
+  text-align: center;
+
+  color: #ffffff;
+}
+
+/* ==================================================
+   IMAGE WRAPPER
+================================================== */
+
+.speaker-image-wrap {
+  position: relative;
+
+  width: 100%;
+  height: 390px;
+
+  overflow: hidden;
+
+  cursor: pointer;
+}
+
+/* ==================================================
+   SPEAKER IMAGE
+================================================== */
+
+.speaker-img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  object-position: center top;
+
+  transition: transform 0.6s ease;
+}
+
+/* ==================================================
+   PURPLE IMAGE OVERLAY
+================================================== */
+
+.speaker-image-wrap::before {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  background: transparent;
+
+  opacity: 0;
+
+  transition: opacity 0.45s ease;
+
+  z-index: 1;
+
+  pointer-events: none;
+}
+
+/* ==================================================
+   SOCIAL ICON CONTAINER
+================================================== */
+
+.speaker-social {
+  position: absolute;
+
+  left: 0;
+  bottom: 25px;
+
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  opacity: 0;
+
+  transform: translateY(40px);
+
+  transition:
+    opacity 0.4s ease,
+    transform 0.5s ease;
+
+  z-index: 2;
+}
+
+/* ==================================================
+   SOCIAL ICON
+================================================== */
+
+.social-icon {
+  width: 50px;
+  height: 50px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: #8b8b8b;
+
+  font-size: 18px;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+/* ==================================================
+   INDIVIDUAL ICON HOVER
+================================================== */
+
+.social-icon:hover {
+  background: #35118d;
+
+  color: #ffffff;
+
+  transform: translateY(-5px);
+}
+
+/* ==================================================
+   HOVER EFFECT
+================================================== */
+
+.speaker-image-wrap:hover::before {
+  opacity: 1;
+}
+
+.speaker-image-wrap:hover .speaker-img {
+  transform: scale(1.05);
+}
+
+.speaker-image-wrap:hover .speaker-social {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* ==================================================
+   CLICK ACTIVE EFFECT
+================================================== */
+
+.speaker-image-wrap.active::before {
+  opacity: 1;
+}
+
+.speaker-image-wrap.active .speaker-img {
+  transform: scale(1.05);
+}
+
+.speaker-image-wrap.active .speaker-social {
+  opacity: 1;
+
+  transform: translateY(0);
+}
+
+/* ==================================================
+   SPEAKER NAME
+================================================== */
+
+.speaker-name {
+  margin: 28px 0 8px;
+
+  color: #ffffff;
+
+  font-size: 23px;
+  font-weight: 500;
+
+  line-height: 1.3;
+}
+
+/* ==================================================
+   SPEAKER ROLE
+================================================== */
+
+.speaker-role {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  line-height: 1.5;
+}
+
+/* ==================================================
+   BOTTOM SPEAKERS
+================================================== */
+
+.bottom-speakers {
+  margin-top: 83px;
+}
+
+/* =========================
+   Event Schedule Section
+========================= */
+
+.schedule-section {
+  background: #f5f5f5;
+  padding: 120px 0;
+}
+
+/* Heading */
+
+.schedule-title {
+  font-size: 70px;
+  font-weight: 700;
+  color: #252558;
+  margin-bottom: 25px;
+}
+
+.schedule-subtitle {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 18px;
+  line-height: 1.9;
+  color: #333;
+}
+
+/* =========================
+   Schedule Tabs
+========================= */
+
+.schedule-tabs {
+  width: 80%;
+  margin-top: 60px;
+  margin-left: 10%;
+  margin-bottom: 80px;
+}
+
+.schedule-tabs .nav-item {
+  flex: 1;
+}
+
+.schedule-tabs .nav-link {
+  width: 100%;
+  border-radius: 0;
+  padding: 40px 15px;
+  background: #ececf1;
+  color: #3413a3;
+  font-size: 22px;
+  font-weight: 700;
+  border: none;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.schedule-tabs .nav-link:hover {
+  color: #3413a3;
+}
+
+.schedule-tabs .nav-link.active {
+  background: #3413a3;
+  color: #fff;
+}
+
+.schedule-tabs .nav-link.active::after {
+  content: "";
+  width: 24px;
+  height: 24px;
+  background: #3413a3;
+  position: absolute;
+  left: 50%;
+  bottom: -12px;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+/* =========================
+   Accordion
+========================= */
+
+.accordion-item {
+  border: 0 !important;
+  border-bottom: 1px solid #e4e1f3 !important;
+  background: transparent;
+}
+
+.accordion-button {
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 35px 0;
+}
+
+.accordion-button:not(.collapsed) {
+  color: inherit;
+}
+
+.accordion-button::after {
+  width: 18px;
+  height: 18px;
+  background-size: 18px;
+}
+
+.time {
+  color: #3413a3;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.accordion-button p {
+  color: #111;
+  font-size: 17px;
+  margin-bottom: 0;
+}
+
+.accordion-body {
+  padding: 0 0 35px 0;
+  color: #7f7b98;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.gallery-section {
+  overflow: hidden;
+}
+
+.gallery-item {
+  height: 450px;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: 0.5s ease;
+}
+
+.gallery-item:hover img {
+  color: #111;
+}
+.gallery-item:hover::before {
+  opacity: 1;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.5);
+  opacity: 0;
+  transition: 0.4s;
+  z-index: 1;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+/*=========================
+    Pricing Section
+=========================*/
+
+.pricing-section {
+  background: #f6f6f6;
+  padding: 100px 0;
+}
+
+.pricing-card {
+  background: #fff;
+  text-align: center;
+  padding: 70px 40px;
+  min-height: 600px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+}
+
+.pricing-card h5 {
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.pricing-card h2 {
+  font-size: 55px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.pricing-card hr {
+  margin: 40px 0;
+  border-color: #ddd;
+}
+
+.pricing-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pricing-card ul li {
+  margin: 18px 0;
+  font-size: 18px;
+  color: #777;
+}
+
+/* =========================
+   Middle Card Always Active
+========================= */
+
+.pricing-active {
+  background: #38179a;
+  min-height: 700px;
+  color: #fff; /* taller card */
+}
+
+.pricing-active h5,
+.pricing-active h2,
+.pricing-active li {
+  color: #fff;
+}
+
+.pricing-active hr {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+/* =========================
+   Hover Only For Side Cards
+========================= */
+
+.pricing-card:not(.pricing-active):hover {
+  background: #38179a;
+}
+
+.pricing-card:not(.pricing-active):hover h5,
+.pricing-card:not(.pricing-active):hover h2,
+.pricing-card:not(.pricing-active):hover li {
+  color: #fff !important;
+}
+
+.pricing-card:not(.pricing-active):hover hr {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.view{ position: relative;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 200px;
+  height: 60px;
+
+  margin-top: 60px;
+  margin-left: 30px;
+
+  overflow: hidden;
+
+  background:black;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  text-decoration: none;
+
+  z-index: 1;
+
+  transition: color 0.4s ease;
+    text-decoration: none;
+}
+
+    
+.view::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: #ffffff;
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: transform 0.4s ease;
+
+  z-index: -1;
+}
+
+/* Button hover */
+
+.view:hover {
+  color: #092f63;
+}
+
+.view:hover::before {
+  transform: scaleY(1);
+}
+
+
+
+.view-active{
+    
+ position: relative;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 180px;
+  height: 60px;
+
+  margin-top: 60px;
+  margin-left: 30px;
+
+  overflow: hidden;
+
+  background:#ffff;
+
+  color: #0d2797;
+
+  font-size: 18px;
+  font-weight: 400;
+
+  text-decoration: none;
+
+  z-index: 1;
+
+  transition: color 0.4s ease;
+    text-decoration: none;
+
+}
+
+
+/* =========================
+   Sponsors Section
+========================= */
+
+.sponsors-section {
+  width: 100%;
+  min-height: 700px;
+
+  background-color: #35148d;
+
+  display: flex;
+  align-items: center;
+
+  padding: 80px 0;
+}
+
+/* =========================
+   Main Container
+========================= */
+
+.sponsors-section .container {
+  max-width: 1320px;
+}
+
+/* =========================
+   Left Content
+========================= */
+
+.sponsors-content {
+  padding-left: 0;
+}
+
+.sponsors-content h2 {
+  color: #ffffff;
+
+  font-size: 45px;
+  font-weight: 700;
+  line-height: 1.25;
+
+  margin: 0 0 38px 55px;
+}
+
+.sponsors-content p {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+  margin-left: 10%;
+
+}
+
+/* =========================
+   Sponsor Grid
+========================= */
+
+.sponsor-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 30px 10px;
+
+  padding-left: -28px;
+}
+
+/* =========================
+   Sponsor Card
+========================= */
+
+.sponsor-card {
+  height: 90px;
+  width: 80%;
+
+  background-color: #ffffff;
+
+  border-radius: 6px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px 20px;
+
+  overflow: hidden;
+}
+
+/* =========================
+   Sponsor Logos
+========================= */
+
+.sponsor-card img {
+  max-width: 200%;
+  height: 100%;
+
+  object-fit: contain;
+
+  display: block;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:80px 15px;
+}
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.blog-card{
+    background:#fff;
+    border:1px solid #efefef;
+    overflow:hidden;
+    transition:all .4s ease;
+    box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.blog-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.blog-image{
+    position:relative;
+    overflow:hidden;
+}
+
+.blog-image img{
+    width:100%;
+    height:380px;
+    object-fit:cover;
+    display:block;
+    transition:transform .6s ease;
+}
+
+.blog-card:hover .blog-image img{
+    transform:scale(1.1);
+}
+
+.blog-image::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    transition:.4s;
+    z-index:1;
+}
+
+
+.date-box{
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:108px;
+    height:90px;
+    background:#3434a6;
+    color:#fff;
+    z-index:2;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.date-box span{
+    font-size:42px;
+    font-weight:700;
+    line-height:1;
+}
+
+.date-box small{
+    font-size:18px;
+}
+
+.blog-content{
+    padding:45px 60px 45px 60px;
+}
+
+.blog-category{
+    color:#1c2658;
+    font-size:18px;
+    display:block;
+    margin-bottom:28px;
+}
+
+.blog-content h3{
+    margin-bottom:35px;
+}
+
+.blog-content h3 a{
+    text-decoration:none;
+    color:#07143b;
+    font-size:24px;
+    line-height:1.4;
+    font-weight:700;
+    transition:0.3s;
+}
+
+.blog-content h3 a:hover{
+    color:#3434a6;
+}
+
+.read-more{
+    text-decoration:none;
+    color:#222;
+    font-size:15px;
+    font-weight:500;
+    letter-spacing:.5px;
+    transition:.3s;
+}
+
+.read-more:hover{
+    color:#3434a6;
+    padding-left:5px;
+}
+
+
+
+
+
+
+
+/* ================================
+   FOOTER SECTION ONLY
+================================ */
+
+.footer {
+    background: #050018;
+    color: #fff;
+    padding-top: 95px;
+}
+
+
+/* ---------- TOP FOOTER ---------- */
+
+.footer-top {
+    padding-bottom: 10px;
+}
+
+.footer-column h4 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 38px;
+}
+
+.footer-column p {
+    color: #78809a;
+    font-size: 14px;
+    line-height: 1.85;
+    margin-bottom: 2px;
+}
+
+
+/* ---------- IMPORTANT LINKS ---------- */
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 3px;
+}
+
+.footer-links a {
+    color: #78809a;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+.footer-links a:hover {
+    color: #fff;
+}
+
+
+/* ---------- NEWSLETTER ---------- */
+
+.newsletter {
+    display: flex;
+    width: 305px;
+    height: 49px;
+    margin-top: 45px;
+}
+
+.newsletter input {
+    width: 235px;
+    height: 49px;
+    border: none;
+    outline: none;
+    padding: 0 23px;
+    font-size: 14px;
+    border-radius: 5px 0 0 5px;
+}
+
+.newsletter button {
+    width: 70px;
+    height: 49px;
+    border: none;
+    background: #3d18a8;
+    color: #fff;
+    border-radius: 0 4px 4px 0;
+    font-size: 15px;
+}
+
+
+/* ---------- EVENTO + STATS ---------- */
+
+.statistics {
+    padding-bottom: 40px;
+}
+
+.evento {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff!important;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.logo-symbol {
+    font-size: 28px;
+    color: white;
+}
+
+
+.stat-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.stat-content strong {
+    color: #fff;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.stat-content span {
+    color: #fff;
+    font-size: 15px;
+}
+
+
+/* ---------- BOTTOM FOOTER ---------- */
+
+.footer-bottom {
+    border-top: 1px solid #28233d;
+    display: flex;
+    align-items: center;
+}
+
+.copyright {
+    color: #78809a;
+    font-size: 16px;
+    margin: 0;
+}
+
+.copyright i {
+    color: #3d18a8;
+}
+
+.copyright a {
+    color: #3d18a8;
+    text-decoration: none;
+}
+
+
+/* ---------- SOCIAL ICONS ---------- */
+
+.social-icons {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #3d18a8;
+}
+
+
+
+
+
+
+
+
+
+/* ===================
+   HERO SECTION
+=================== */
+
+.about-banner{
+  margin-top: 30px;
+    position: relative;
+    background: #2f308b;
+    height: 500px;
+    overflow: hidden;
+}
+
+.about-banner h1{
+  margin-top: 10%;
+    color: #ffffff;
+    font-size: 50px;
+    font-weight: 700;
+}
+
+/* Dots Pattern */
+
+.dot-pattern{
+    position: absolute;
+    top: 20px;
+    left: 10px;
+    width: 230px;
+    height: 230px;
+
+    background-image:
+    radial-gradient(
+        rgba(255, 170, 190, 0.85) 2px,
+        transparent 2px
+    );
+
+    background-size: 18px 18px;
+}
+
+
+
+
+
+
+
+
+.team-section {
+    padding: 10px 0 100px;
+    background: #fff;
+}
+
+.team-card {
+    text-align: center;
+}
+
+.team-image {
+    position: relative;
+    height: 350px;
+    overflow: hidden;
+}
+
+.team-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Social icons */
+
+.social-icons {
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    gap: 10px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: all 0.3s ease;
+}
+
+.team-image:hover .social-icons {
+    opacity: 1;
+    visibility: visible;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+
+    background: #fff;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #999;
+    text-decoration: none;
+
+    font-size: 18px;
+}
+
+.social-icons a:hover {
+    background: #32109d;
+    color: #fff;
+}
+
+/* Text */
+
+.team-info {
+    padding-top: 27px;
+    padding-bottom: 30px;
+}
+
+.team-info h4 {
+    margin: 0;
+
+    color: #27119c;
+
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.team-info p {
+    margin: 8px 0 0;
+
+    color: #27119c;
+
+    font-size: 18px;
+    font-weight: 400;
+}
+
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    background: #ffffff;
+    padding: 55px 0 110px;
+    margin-top: -40px;
+}
+
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.contact-title {
+    font-size: 30px;
+    font-weight: 500;
+    color: #172b4d;
+
+    margin-bottom: 20px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.contact-input {
+    border: 1px solid #e1e1e1;
+    border-radius: 0;
+
+    height: 54px;
+
+    padding: 15px 22px;
+
+    font-size: 14px;
+    color: #555;
+
+    box-shadow: none;
+}
+
+.contact-input::placeholder {
+    color: #a7a7a7;
+}
+
+.contact-input:focus {
+    border-color: #e1e1e1;
+    box-shadow: none;
+}
+
+
+/* Message box */
+
+.message-box {
+    width: 100%;
+    height: 213px;
+
+    resize: both;
+
+    padding: 12px 24px;
+}
+
+
+/* =========================
+   SEND BUTTON
+========================= */
+
+.send-btn {
+    width: 152px;
+    height: 67px;
+
+    margin-top: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #3210e8;
+
+    color: #3210a8;
+
+    font-size: 14px;
+    letter-spacing: 5px;
+
+    transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+    background: #3210e8;
+    color: #ffffff;
+}
+
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.contact-info {
+    padding-left: 65px;
+    padding-top: 53px;
+}
+
+
+/* Individual contact item */
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+
+    margin-bottom: 50px;
+}
+
+
+/* Icons */
+
+.contact-icon {
+    width: 42px;
+
+    flex-shrink: 0;
+
+    margin-right: 10px;
+
+    color: #8b9aaa;
+
+    font-size: 31px;
+    line-height: 1;
+}
+
+
+/* Contact heading */
+
+.contact-item h5 {
+    margin: 0 0 5px;
+
+    color: #111111;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    line-height: 1.3;
+}
+
+
+/* Contact paragraph */
+
+.contact-item p {
+    margin: 0;
+
+    color: #777777;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .contact-info {
+        padding-left: 15px;
+        padding-top: 50px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .contact-section {
+        padding: 40px 15px 80px;
+    }
+
+    .contact-title {
+        font-size: 26px;
+    }
+
+    .message-box {
+        height: 200px;
+    }
+
+    .contact-info {
+        padding-left: 0;
+    }
+
+}
+
+/* ===================
+   RESPONSIVE
+=================== */
+
+@media (max-width: 991px){
+
+    .navbar-nav{
+        text-align: center;
+        padding: 20px 0;
+    }
+
+    .navbar-nav .nav-link{
+        margin: 10px 0;
+    }
+
+    .ticket-btn{
+        display: block;
+        width: fit-content;
+        margin: auto;
+    }
+
+    .about-banner h1{
+        font-size: 42px;
+    }
+}
+
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 991px) {
+
+    .footer {
+        padding-top: 70px;
+    }
+
+    .footer-column {
+        margin-bottom: 45px;
+    }
+
+    .statistics {
+        padding-bottom: 70px;
+    }
+
+    .stat-item {
+        margin-bottom: 30px;
+    }
+
+    .social-icons {
+        justify-content: flex-start;
+        margin-top: 20px;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .newsletter {
+        width: 100%;
+        max-width: 305px;
+    }
+
+    .footer-column h4 {
+        font-size: 19px;
+    }
+
+    .footer-column p {
+        font-size: 16px;
+    }
+
+    .evento-logo {
+        font-size: 28px;
+    }
+
+    .stat-content strong {
+        font-size: 24px;
+    }
+
+    .stat-content span {
+        font-size: 15px;
+    }
+
+    .copyright {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .back-to-top {
+        width: 50px;
+        height: 50px;
+        right: 18px;
+    }
+}
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 991px) {
+  .sponsors-section {
+    min-height: auto;
+    padding: 70px 0;
+  }
+
+  .sponsors-content {
+    margin-bottom: 50px;
+  }
+
+  .sponsors-content h2 {
+    font-size: 44px;
+  }
+
+  .sponsor-grid {
+    padding-left: 0;
+    gap: 25px;
+  }
+}
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 767px) {
+  .sponsors-section {
+    padding: 60px 20px;
+  }
+
+  .sponsors-content h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+  }
+
+  .sponsors-content p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .sponsor-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .sponsor-card {
+    height: 100px;
+    padding: 15px;
+  }
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 480px) {
+  .sponsor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sponsor-card {
+    height: 110px;
+  }
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 991px) {
+  .pricing-active {
+    min-height: 600px;
+  }
+
+  .pricing-card {
+    min-height: auto;
+  }
+
+  .pricing-card h2 {
+    font-size: 42px;
+  }
+}
+@media (max-width: 991px) {
+  .gallery-item {
+    height: 320px;
+  }
+
+  .col-lg-6,
+  .col-lg-3 {
+    width: 100%;
+  }
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 991px) {
+  .schedule-title {
+    font-size: 50px;
+  }
+
+  .schedule-tabs .nav-link {
+    padding: 25px 10px;
+    font-size: 18px;
+  }
+
+  .time {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 767px) {
+  .schedule-title {
+    font-size: 38px;
+  }
+
+  .schedule-tabs {
+    gap: 10px;
+  }
+
+  .schedule-tabs .nav-item {
+    width: 50%;
+    flex: auto;
+  }
+
+  .schedule-tabs .nav-link {
+    font-size: 16px;
+    padding: 18px 10px;
+  }
+
+  .time {
+    font-size: 20px;
+  }
+
+  .accordion-button p {
+    font-size: 16px;
+  }
+
+  .accordion-body {
+    font-size: 15px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE - TABLET
+================================================== */
+
+@media (max-width: 991px) {
+  .speakers-section {
+    padding: 60px 0 80px;
+  }
+
+  .speakers-content {
+    margin-bottom: 60px;
+  }
+
+  .speakers-title {
+    font-size: 48px;
+  }
+
+  .speaker-image-wrap {
+    height: 350px;
+  }
+
+  .speaker-name {
+    font-size: 20px;
+  }
+
+  .speaker-role {
+    font-size: 16px;
+  }
+
+  .bottom-speakers {
+    margin-top: 60px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE - MOBILE
+================================================== */
+
+@media (max-width: 767px) {
+  .speakers-section {
+    padding: 50px 0 70px;
+  }
+
+  .speakers-title {
+    font-size: 36px;
+
+    line-height: 1.25;
+
+    letter-spacing: -0.5px;
+
+    margin-bottom: 30px;
+  }
+
+  .speakers-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .speaker-btn {
+    width: 200px;
+    height: 65px;
+
+    margin-top: 40px;
+
+    font-size: 16px;
+  }
+
+  .speaker-image-wrap {
+    height: 250px;
+  }
+
+  .speaker-social {
+    bottom: 15px;
+
+    gap: 8px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+
+    font-size: 16px;
+  }
+
+  .speaker-name {
+    margin-top: 18px;
+
+    font-size: 16px;
+  }
+
+  .speaker-role {
+    font-size: 14px;
+  }
+
+  .bottom-speakers {
+    margin-top: 45px;
+  }
+}
+
+/* ==============================
+   TABLET
+================================ */
+
+@media (max-width: 991px) {
+  .speakers-section {
+    padding: 60px 0 80px;
+  }
+
+  .speakers-content {
+    margin-bottom: 60px;
+  }
+
+  .speakers-title {
+    font-size: 48px;
+  }
+
+  .speaker-img {
+    height: 350px;
+  }
+
+  .bottom-speakers {
+    margin-top: 60px;
+  }
+}
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 767px) {
+  .speakers-section {
+    padding: 50px 0 70px;
+  }
+
+  .speakers-title {
+    font-size: 36px;
+
+    line-height: 1.25;
+
+    margin-bottom: 30px;
+  }
+
+  .speakers-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .speaker-btn {
+    width: 200px;
+    height: 65px;
+
+    margin-top: 40px;
+
+    font-size: 16px;
+  }
+
+  .speaker-img {
+    height: 250px;
+  }
+
+  .speaker-name {
+    margin-top: 18px;
+
+    font-size: 16px;
+  }
+
+  .speaker-role {
+    font-size: 14px;
+  }
+
+  .bottom-speakers {
+    margin-top: 45px;
+  }
+}
+
+/* ==========================================
+   BACK TO TOP
+========================================== */
+
+.back-top {
+  position: fixed;
+
+  right: 30px;
+  bottom: 16px;
+
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background-color: #4218a7;
+
+  color: #ffffff;
+
+  font-size: 27px;
+
+  text-decoration: none;
+
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.18);
+
+  z-index: 9999;
+
+  transition: all 0.3s ease;
+}
+
+/* Back button hover */
+
+.back-top:hover {
+  background-color: #301187;
+
+  color: #ffffff;
+
+  transform: translateY(-3px);
+}
+
+/* ==========================================
+   LARGE SCREEN
+========================================== */
+
+@media (max-width: 1200px) {
+  .conference-title {
+    font-size: 50px;
+  }
+
+  .conference-text {
+    font-size: 16px;
+  }
+
+  .event-info {
+    gap: 50px;
+  }
+
+  .main-image {
+    width: 500px;
+  }
+
+  .small-image {
+    left: -90px;
+  }
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 991px) {
+  .conference-section {
+    padding-top: 70px;
+    padding-bottom: 70px;
+  }
+
+  .conference-title {
+    font-size: 48px;
+  }
+
+  .conference-text {
+    max-width: 100%;
+  }
+
+  .event-info {
+    gap: 70px;
+  }
+
+  .image-wrapper {
+    height: 600px;
+
+    margin-top: 50px;
+  }
+
+  .main-image {
+    width: 75%;
+    height: 560px;
+  }
+
+  .small-image {
+    left: 10%;
+    bottom: 0;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+  .conference-section {
+    padding-top: 50px;
+    padding-bottom: 70px;
+  }
+
+  .conference-title {
+    margin-bottom: 30px;
+
+    font-size: 36px;
+
+    line-height: 1.25;
+
+    letter-spacing: -1px;
+  }
+
+  .conference-text {
+    margin-bottom: 30px;
+
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+  .conference-text:nth-of-type(2) {
+    margin-bottom: 40px;
+  }
+
+  /* Event details stack */
+
+  .event-info {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 25px;
+  }
+
+  .event-box {
+    gap: 18px;
+  }
+
+  .event-title {
+    font-size: 20px;
+  }
+
+  .event-location {
+    font-size: 14px;
+  }
+
+  /* Purple line */
+
+  .purple-line {
+    width: 200px;
+
+    margin-top: 50px;
+  }
+
+  /* Images */
+
+  .image-wrapper {
+    height: 440px;
+
+    margin-top: 40px;
+  }
+
+  .main-image {
+    width: 90%;
+    height: 400px;
+  }
+
+  .small-image {
+    left: 0;
+    bottom: 0;
+
+    width: 65%;
+    height: 170px;
+
+    border-width: 6px;
+  }
+
+  /* Back button */
+
+  .back-top {
+    right: 20px;
+    bottom: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    font-size: 21px;
+  }
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 991px) {
+  .evento-navbar {
+    height: auto;
+    min-height: 90px;
+  }
+
+  .evento-navbar .navbar-collapse {
+    padding: 20px 0;
+  }
+
+  .evento-navbar .navbar-nav {
+    align-items: flex-start !important;
+  }
+
+  .ticket-btn {
+    margin-top: 10px;
+  }
+
+  .hero-section {
+    min-height: 650px;
+  }
+
+  .hero-container {
+    min-height: 650px;
+  }
+
+  .hero-title {
+    font-size: 62px;
+  }
+
+  .hero-small-title {
+    margin-bottom: 35px;
+  }
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 576px) {
+  .evento-logo {
+    font-size: 28px;
+  }
+
+  .logo-icon {
+    font-size: 35px;
+  }
+
+  .hero-section {
+    min-height: 600px;
+  }
+
+  .hero-container {
+    min-height: 600px;
+  }
+
+  .hero-small-title {
+    gap: 15px;
+    font-size: 13px;
+    margin-bottom: 30px;
+  }
+
+  .small-line {
+    width: 45px;
+  }
+
+  .hero-title {
+    font-size: 44px;
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 40px;
+  }
+
+  .download-btn {
+    width: 155px;
+    height: 60px;
+  }
+
+  .play-btn {
+    width: 60px;
+    height: 60px;
+  }
+}
